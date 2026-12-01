@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ZexChess – Free Online Chess with Bots &amp; Friends</title>
+<meta name="description" content="Play free online chess with 8 bot levels or challenge friends in live rooms. Customize 110 boards and 100 piece sets in ZexChess for web and Android.">
+<meta name="keywords" content="ZexChess, play chess online, free chess game, chess vs bot, chess with friends, Android chess app, chess board themes, chess lessons">
+<meta name="author" content="Paras Sharma, Zex Studio">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#212121">
+
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/webp;base64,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">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ZexChess">
+<meta property="og:title" content="ZexChess – Free Online Chess with Bots &amp; Friends"><meta property="og:description" content="Play free online chess with 8 bot levels or challenge friends in live rooms. Customize boards and piece sets.">
+<meta property="og:image" content="icon-512.png" id="ogi">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ZexChess – Free Online Chess with Bots &amp; Friends"><meta name="twitter:description" content="Play free online chess with 8 bot levels or challenge friends in live rooms. Customize boards and piece sets."><meta name="twitter:image" content="icon-512.png">
+<script type="application/ld+json" id="ld">{}</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#212121;--bg2:#171717;--card:#2a2a2a;--ln:#ffffff1f;--tx:#ececec;--mu:#9b9b9b;--ac:#10a37f;--bt:#fff;--btx:#0d0d0d;--gl:#ffffff10;--board:url(assets/boards/classic_wood.webp);--set:url(assets/pieces/classic_wood.webp)}
+[data-theme=light]{--bg:#fff;--bg2:#f7f7f8;--card:#fff;--ln:#0000001a;--tx:#0d0d0d;--mu:#6e6e80;--ac:#10a37f;--bt:#0d0d0d;--btx:#fff;--gl:#00000008}
+[data-theme=midnight]{--bg:#0b0f1a;--bg2:#070a12;--card:#121829;--ln:#ffffff1a;--tx:#e6ebff;--mu:#8b95b8;--ac:#6c8cff;--bt:#e6ebff;--btx:#0b0f1a;--gl:#6c8cff14}
+[data-theme=graphite]{--bg:#000;--bg2:#0a0a0a;--card:#111;--ln:#ffffff1a;--tx:#fff;--mu:#8a8a8a;--ac:#d4d4d8;--bt:#fff;--btx:#000;--gl:#ffffff0d}
+[data-theme=emerald]{--bg:#07130f;--bg2:#050e0b;--card:#0e211a;--ln:#ffffff1a;--tx:#e7fff4;--mu:#7fb39d;--ac:#34d399;--bt:#e7fff4;--btx:#07130f;--gl:#34d39914}
+[data-theme=violet]{--bg:#120b1f;--bg2:#0d0717;--card:#1b1230;--ln:#ffffff1a;--tx:#f3eaff;--mu:#a393c4;--ac:#a78bfa;--bt:#f3eaff;--btx:#120b1f;--gl:#a78bfa14}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;transition:background .4s,color .4s;overflow-x:hidden}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.025em}a{color:inherit}
+.i{width:1.15em;height:1.15em;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;flex:none}
+#pg{position:fixed;top:0;left:0;height:2px;width:0;z-index:90;background:var(--ac)}
+#glow{position:fixed;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(var(--gl),transparent 65%);left:50%;top:25%}
+header{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:6px;padding:10px 18px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px;cursor:pointer;user-select:none;margin-right:auto}.brand img{width:34px;height:34px;border-radius:9px}
+nav{display:flex;gap:2px;align-items:center}nav a.l{display:inline-flex;gap:7px;align-items:center;text-decoration:none;color:var(--mu);padding:8px 12px;border-radius:99px;font-size:14px;transition:.2s}nav a.l:hover{background:var(--gl);color:var(--tx)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;cursor:pointer;font:500 14px Inter,sans-serif;padding:10px 18px;border-radius:99px;color:var(--btx);background:var(--bt);text-decoration:none;transition:transform .2s,opacity .2s,background .2s}
+.btn:hover{opacity:.88}.btn:active{transform:scale(.97)}.btn.g{background:transparent;color:var(--tx);border-color:var(--ln)}.btn.g:hover{background:var(--gl)}.btn.big{padding:14px 26px;font-size:15px}.btn.s{padding:6px 12px;font-size:12px}.btn[disabled]{opacity:.45;pointer-events:none}.btn.rd{background:#e5484d;color:#fff}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--mu);margin:0 8px}.live i{width:7px;height:7px;border-radius:50%;background:#777}.live.on i{background:var(--ac);box-shadow:0 0 8px var(--ac);animation:pl 1.6s infinite}@keyframes pl{50%{opacity:.4}}
+.tm{position:relative}.tmm{position:absolute;right:0;top:46px;display:none;padding:8px;border-radius:16px;background:var(--card);border:1px solid var(--ln);box-shadow:0 20px 50px #0006;min-width:170px}.tmm.show{display:block}
+.tmm button{display:flex;gap:10px;align-items:center;width:100%;padding:9px 10px;border:0;border-radius:10px;background:none;color:var(--tx);cursor:pointer;font:500 14px Inter}.tmm button:hover,.tmm button.on{background:var(--gl)}.tmm span{width:18px;height:18px;border-radius:50%;border:1px solid var(--ln)}
+.ib{display:grid;place-items:center;width:38px;height:38px;border-radius:99px;border:1px solid var(--ln);background:none;color:var(--tx);cursor:pointer;font-size:18px}.ib:hover{background:var(--gl)}
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;max-width:1180px;margin:0 auto;padding:70px 22px 30px}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:6px 14px;border:1px solid var(--ln);border-radius:99px;background:var(--gl);color:var(--mu);font-size:13px;margin-bottom:20px}
+.hero h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02;letter-spacing:-.04em;background:linear-gradient(180deg,var(--tx) 40%,var(--mu));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mu);font-size:19px;max-width:520px;margin:20px 0 0}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hl>*{animation:up .8s both}.hl>*:nth-child(2){animation-delay:.1s}.hl>*:nth-child(3){animation-delay:.2s}.hl>*:nth-child(4){animation-delay:.3s}@keyframes up{from{opacity:0;transform:translateY(24px);filter:blur(6px)}}
+.bwrap{width:min(480px,100%);margin:auto;perspective:1400px;animation:up 1s .25s both}
+.bdo{position:relative;transform:rotateX(6deg) rotateZ(-1.5deg);animation:bf 7s ease-in-out infinite;transform-style:preserve-3d}@keyframes bf{50%{transform:rotateX(2deg) rotateZ(1deg) translateY(-8px)}}
+.bd{position:relative;aspect-ratio:1;display:grid;grid-template:repeat(8,1fr)/repeat(8,1fr);border-radius:14px;overflow:hidden;border:1px solid var(--ln);box-shadow:0 40px 90px #0007,0 0 0 6px var(--gl)}
+.q{background-image:var(--board);background-size:200% 100%;background-position:0 0;position:relative}.q.d{background-position:100% 0}.q.h:after{content:"";position:absolute;inset:0;background:#ffd84a;opacity:.45}
+.pc{display:block;width:100%;height:100%;background-image:var(--set);background-size:600% 200%;background-position:var(--x) var(--y);filter:drop-shadow(0 3px 3px #0006)}
+#pcs{position:absolute;inset:0;transition:opacity .6s}#pcs.fo{opacity:0}.p{position:absolute;left:0;top:0;width:12.5%;height:12.5%;transition:transform .8s cubic-bezier(.5,0,.2,1),opacity .4s,scale .4s}.p.x{opacity:0;scale:.2}
+.badge{position:absolute;right:-14px;bottom:-30px;width:60px;border-radius:15px;border:1px solid var(--ln);box-shadow:0 12px 30px #0008;transform:translateZ(40px)}
+.pl{display:flex;align-items:center;gap:10px;padding:10px 4px;font-size:14px}.pl small{display:block;color:var(--mu);font-size:12px}
+.pav{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--card);border:1px solid var(--ln);font-size:18px}.think{margin-left:auto;font-size:12px;color:var(--mu)}.think i{display:inline-block;width:4px;height:4px;margin-left:3px;border-radius:50%;background:var(--ac);animation:pl 1s infinite}.think i:nth-child(2){animation-delay:.2s}.think i:nth-child(3){animation-delay:.4s}
+.strip{position:relative;z-index:1;max-width:1180px;margin:20px auto 0;padding:0 22px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.st{text-align:center;padding:20px 8px;border-radius:18px;background:var(--card);border:1px solid var(--ln)}.st b{display:block;font:700 34px Inter;letter-spacing:-.03em}.st span{color:var(--mu);font-size:13px}
+section{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:56px 22px}
+section>h2{font-size:clamp(26px,4vw,38px);margin-bottom:6px}.sub{color:var(--mu);margin:0 0 26px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:20px;padding:22px;transition:border-color .3s,transform .3s;transform:perspective(800px) rotateX(var(--rx,0)) rotateY(var(--ry,0))}.card:hover{border-color:color-mix(in srgb,var(--tx) 35%,transparent)}
+.card .ic{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;font-size:22px;background:var(--gl);border:1px solid var(--ln);margin-bottom:14px}.card h3{font-size:18px;margin-bottom:6px}.card p{margin:0;color:var(--mu);font-size:14.5px}
+.card img.ev{width:100%;border-radius:12px;margin-bottom:12px;aspect-ratio:16/9;object-fit:cover}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.playbox{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--ln);background:var(--bg2);aspect-ratio:16/9;display:grid;place-items:center}
+.playbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}.pposter{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;background:radial-gradient(circle at 50% 40%,var(--gl),transparent 60%)}
+.pposter .bd{width:min(220px,50%);margin:0 auto 18px;animation:bf 7s ease-in-out infinite}.pbar{display:flex;gap:8px;justify-content:flex-end;margin-top:12px;flex-wrap:wrap}
+.dl{display:flex;flex-direction:column;gap:6px}.dl .btn{margin-top:14px;align-self:flex-start}.bar{height:6px;border-radius:9px;background:var(--gl);overflow:hidden;margin-top:12px;display:none}.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .2s}
+.cz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:26px;align-items:start}.czb{width:min(100%,380px);margin:auto}
+.czb .bd{animation:none}.czb .q{display:grid}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin}.chips button{flex:none;border:2px solid transparent;border-radius:12px;padding:0;cursor:pointer;background:var(--card);overflow:hidden;width:92px;height:46px;position:relative}.chips.pcs button{height:68px}
+.chips button.on{border-color:var(--tx)}.chips .cb{width:100%;height:100%;background-image:var(--u);background-size:100% 100%}.chips.pcs .cb{background-size:600% 200%;background-position:100% 0;background-color:var(--bg2)}
+.cl{font-size:13px;color:var(--mu);margin:6px 0 2px;display:flex;justify-content:space-between}
+table{width:100%;border-collapse:collapse}th,td{padding:12px 8px;text-align:left;border-bottom:1px solid var(--ln);font-size:14px}th{color:var(--mu);font-weight:500}tr.me td{background:var(--gl)}
+.av{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;font-weight:600;color:#fff;margin-right:10px;vertical-align:middle}.rk{font-weight:600;color:var(--mu)}
+.prof{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.prof .av{width:60px;height:60px;font-size:26px}.stat{text-align:center;min-width:70px}.stat b{display:block;font-size:24px}.stat span{font-size:12px;color:var(--mu)}
+.empty{color:var(--mu);padding:8px 0}.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--ln)}.row small{color:var(--mu);display:block}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ac)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step .n{font-size:13px;color:var(--mu);margin-bottom:10px}
+details{border:1px solid var(--ln);border-radius:16px;background:var(--card);margin-bottom:10px;overflow:hidden}summary{cursor:pointer;padding:16px 20px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:10px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--mu);font-size:20px;line-height:1}details[open] summary:after{content:"–"}details p{margin:0;padding:0 20px 18px;color:var(--mu)}
+.fin{text-align:center;padding:64px 20px;border-radius:28px;border:1px solid var(--ln);background:radial-gradient(circle at 50% 0,var(--gl),transparent 70%),var(--card)}.fin h2{font-size:clamp(28px,5vw,46px)}.fin p{color:var(--mu);margin:10px 0 24px}
+footer{position:relative;z-index:1;border-top:1px solid var(--ln);padding:34px 22px;text-align:center;color:var(--mu);font-size:13px}.soc{display:flex;gap:10px;justify-content:center;margin-bottom:16px;flex-wrap:wrap}.soc a{display:grid;place-items:center;width:42px;height:42px;border-radius:99px;border:1px solid var(--ln);color:var(--tx);font-size:19px;transition:.2s}.soc a:hover{background:var(--gl);transform:translateY(-3px)}
+.ov{position:fixed;inset:0;background:#000a;backdrop-filter:blur(4px);z-index:80;display:none;place-items:center;padding:14px;overflow:auto}.ov.show{display:grid}
+.box{width:min(420px,100%);background:var(--bg);border:1px solid var(--ln);border-radius:22px;padding:24px;box-shadow:0 30px 80px #000a}.box.wide{width:min(980px,100%);max-height:94vh;overflow:auto}
+input,textarea,select{width:100%;margin:5px 0 10px;padding:11px 13px;border-radius:12px;border:1px solid var(--ln);background:var(--bg2);color:var(--tx);font:15px Inter,sans-serif}input:focus,textarea:focus,select:focus{outline:2px solid var(--ac);outline-offset:0}input[type=checkbox]{width:auto}
+label.k{font-size:12px;color:var(--mu);display:block}.tabs{display:flex;gap:6px;margin:12px 0;overflow-x:auto;padding-bottom:4px}.tabs .btn{flex:none}.tabs .btn.on{background:var(--bt);color:var(--btx)}.tabs .btn:not(.on){background:transparent;color:var(--tx);border-color:var(--ln)}
+.msg{font-size:13px;min-height:18px;color:var(--mu)}.msg.err{color:#ff7b7b}.msg.ok{color:var(--ac)}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.hide{display:none!important}
+.er{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:start;padding:8px 0;border-bottom:1px solid var(--ln)}.er code{font-size:11px;color:var(--mu);word-break:break-all;padding-top:14px}.er textarea{min-height:44px;margin:0}
+.lr{display:grid;grid-template-columns:110px 1fr 1.5fr auto;gap:8px;align-items:center}.lr input,.lr select{margin:0}
+body.edit [data-ck]{outline:1px dashed color-mix(in srgb,var(--ac) 70%,transparent);outline-offset:3px;cursor:text;min-width:20px}body.edit [data-ck]:focus{outline:2px solid var(--ac);background:var(--gl)}
+#eb{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:85;display:none;gap:12px;align-items:center;padding:10px 12px 10px 18px;border-radius:99px;background:var(--bg);border:1px solid var(--ac);box-shadow:0 20px 50px #000a;font-size:14px}body.edit #eb{display:flex}
+#cur{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--bg);transition:opacity .7s .5s,visibility 0s 1.2s}#cur img{width:84px;border-radius:22px;animation:cp 1.1s ease-in-out infinite alternate}#cur.open{opacity:0;visibility:hidden}@keyframes cp{to{transform:scale(1.12)}}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:36px}.bwrap{order:-1}.strip{grid-template-columns:repeat(2,1fr)}.steps,.cz,.two{grid-template-columns:1fr}nav a.l{display:none}.lr{grid-template-columns:1fr}.er{grid-template-columns:1fr}.er code{padding-top:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body:not(.edit) .hero h1{-webkit-user-select:none;user-select:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></symbol>
+<symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+<symbol id="i-news" viewBox="0 0 24 24"><path d="M4 4h13v16H6a2 2 0 0 1-2-2zM17 8h3v10a2 2 0 0 1-2 2M8 8h5M8 12h5M8 16h3"/></symbol>
+<symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 14h.01M15 14h.01M2 14h2M20 14h2"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/></symbol>
+<symbol id="i-palette" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.5-.7 1.5-1.5 0-.4-.2-.7-.4-1-.3-.3-.4-.6-.4-1 0-.8.7-1.5 1.5-1.5H16c3.3 0 6-2.7 6-6 0-4.4-4.5-8-10-8z"/></symbol>
+<symbol id="i-crown" viewBox="0 0 24 24"><path d="M2 19h20M3 18L2 7l5 4 5-7 5 7 5-4-1 11z"/></symbol>
+<symbol id="i-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6l6 6-6 6"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+<symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+<symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="M2 20h20"/></symbol>
+<symbol id="i-term" viewBox="0 0 24 24"><path d="M4 17l6-6-6-6M12 19h8"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+<symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+<symbol id="i-yt" viewBox="0 0 24 24"><path d="M22.5 7.2a2.5 2.5 0 0 0-1.7-1.8C19.2 5 12 5 12 5s-7.2 0-8.8.4A2.5 2.5 0 0 0 1.5 7.2C1 8.8 1 12 1 12s0 3.200.5 4.800a2.500 2.500 0 0 0 1.700 1.800C4.800 19 12 19 12 19s7.200 0 8.800-.4a2.500 2.500 0 0 0 1.700-1.800C23 15.200 23 12 23 12s0-3.200-.5-4.800z"/><path d="M10 15l5-3-5-3z"/></symbol>
+<symbol id="i-tg" viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.500a8.400 8.400 0 0 1-9 8.400 8.500 8.500 0 0 1-3.800-.9L3 21l1.900-5.200A8.500 8.500 0 1 1 21 11.500z"/></symbol>
+<symbol id="i-full" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9M16.500 3.500a2.100 2.100 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15V3m0 0L8 7m4-4l4 4M4 21h16"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+<symbol id="i-x2" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+<symbol id="i-q" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.100 9a3 3 0 0 1 5.800 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+</defs></svg>
+
+<div id="cur"><img src="data:image/webp;base64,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" alt=""></div>
+<div id="pg"></div><div id="glow"></div>
+<header>
+  <div class="brand" id="logo"><img src="data:image/webp;base64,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" alt="ZexChess logo"><span>ZexChess</span></div>
+  <nav><a class="l" href="#play"><svg class="i"><use href="#i-play"/></svg><span data-ck="nav.play">Play</span></a><a class="l" href="#download"><svg class="i"><use href="#i-dl"/></svg><span data-ck="nav.dl">Download</span></a><a class="l" href="#custom"><svg class="i"><use href="#i-palette"/></svg><span data-ck="nav.cz">Customize</span></a><a class="l" href="#board"><svg class="i"><use href="#i-trophy"/></svg><span data-ck="nav.lb">Leaderboard</span></a><a class="l" href="#faq"><svg class="i"><use href="#i-q"/></svg><span data-ck="nav.faq">FAQ</span></a></nav>
+  <span class="live" id="lv"><i></i><span>offline</span></span>
+  <div class="tm"><button class="ib" id="tmb" aria-label="Theme"><svg class="i"><use href="#i-palette"/></svg></button><div class="tmm" id="tmm"></div></div>
+  <button class="btn" id="bAuth">Sign in</button>
+</header>
+<div class="hero" id="top">
+  <div class="hl"><span class="pill"><svg class="i"><use href="#i-bolt"/></svg><span data-ck="hero.pill">Real-time chess platform</span></span>
+  <h1><span data-ck="hero.h1">Play Chess. Rule like Royalty.</span></h1>
+  <p data-ck="hero.p">Challenge 8 smart bots, battle friends in online rooms and customize with 110 boards and 100 piece sets. One account for game and website, always in sync.</p>
+  <div class="cta"><a class="btn big" href="#play"><svg class="i"><use href="#i-play"/></svg><span data-ck="hero.b1">Play in browser</span></a><a class="btn g big" href="#download"><svg class="i"><use href="#i-dl"/></svg><span data-ck="hero.b2">Download app</span></a></div></div>
+  <div class="bwrap"><div class="pl"><span class="pav"><svg class="i"><use href="#i-bot"/></svg></span><div><b>Zex Apex</b><small data-ck="hero.bot">Bot · Level 8</small></div><span class="think" id="th">thinking<i></i><i></i><i></i></span></div>
+    <div class="bdo"><div class="bd" id="bd"><div id="pcs"></div></div><img class="badge" src="data:image/webp;base64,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" alt="ZexChess"></div>
+    <div class="pl"><span class="pav"><svg class="i"><use href="#i-user"/></svg></span><div><b data-ck="hero.you">You</b><small data-ck="hero.you2">Your move</small></div></div></div>
+</div>
+<div class="strip rv"><div class="st"><b data-n="8">0</b><span data-ck="st.1">Bot levels</span></div><div class="st"><b data-n="110">0</b><span data-ck="st.2">Boards</span></div><div class="st"><b data-n="100">0</b><span data-ck="st.3">Piece sets</span></div><div class="st"><b data-n="22">0</b><span data-ck="st.4">Frame kits</span></div></div>
+
+<section id="features" class="rv"><h2 data-ck="ft.h">Everything you need to play</h2><p class="sub" data-ck="ft.s">A complete chess experience built for mobile and the web.</p><div class="grid">
+<div class="card"><div class="ic"><svg class="i"><use href="#i-bot"/></svg></div><h3 data-ck="f1.t">8 Bot Levels</h3><p data-ck="f1.p">From beginner-friendly to Zex Apex. Low levels make human-like mistakes, top level searches deep.</p></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#i-globe"/></svg></div><h3 data-ck="f2.t">Online Rooms</h3><p data-ck="f2.p">Create a room and invite friends by ZexUID. Server-validated moves, live clocks and Elo rating.</p></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#i-palette"/></svg></div><h3 data-ck="f3.t">Customize</h3><p data-ck="f3.p">110 boards, 100 piece sets and 22 frame kits with live preview.</p></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#i-crown"/></svg></div><h3 data-ck="f4.t">Royal Animations</h3><p data-ck="f4.p">Crown on victory, coronation on promotion and a checkmate shockwave.</p></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#i-cpu"/></svg></div><h3 data-ck="f5.t">AI Arena</h3><p data-ck="f5.p">Play against top AI models, or watch AI vs Zex bot.</p></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#i-book"/></svg></div><h3 data-ck="f6.t">Learn</h3><p data-ck="f6.p">10 interactive lessons with narration in English and Hindi.</p></div>
+</div></section>
+
+<section id="play" class="rv"><h2 data-ck="pl.h">Play ZexChess in your browser</h2><p class="sub" data-ck="pl.s">No install needed. Tap play and start your first game.</p>
+<div class="playbox" id="pbox"><div class="pposter" id="ppost"><div><div class="bd" id="pbd"></div><div id="pnote" style="color:var(--mu);margin-bottom:14px"></div><button class="btn big" id="pgo"><svg class="i"><use href="#i-play"/></svg><span data-ck="pl.btn">Play now</span></button></div></div></div>
+<div class="pbar"><button class="btn g s" id="pfs"><svg class="i"><use href="#i-full"/></svg>Fullscreen</button><a class="btn g s" id="ptab" target="_blank" rel="noopener"><svg class="i"><use href="#i-link"/></svg>Open in new tab</a></div></section>
+
+<section id="download" class="rv"><h2 data-ck="dl.h">Download ZexChess</h2><p class="sub" data-ck="dl.s">Play on every device. Same account everywhere.</p><div class="grid" id="dls"></div></section>
+
+<section id="custom" class="rv"><h2 data-ck="cz.h">Make it yours</h2><p class="sub" data-ck="cz.s">Pick from the real boards and piece sets used in the game. Preview updates live.</p>
+<div class="cz"><div class="czb"><div class="bd" id="cbd"></div></div><div><div class="cl"><b>Boards</b><span id="cbn"></span></div><div class="chips" id="cbc"></div><div class="cl"><b>Piece sets</b><span id="cpn"></span></div><div class="chips pcs" id="cpc"></div></div></div></section>
+
+<section id="board" class="rv"><h2 data-ck="lb.h">Live leaderboard</h2><p class="sub" data-ck="lb.s">Ratings update in real time as games finish.</p><div class="card" id="lb"><div class="empty">Sign in to see the live leaderboard.</div></div></section>
+<section id="me" class="hide"><h2>My profile</h2><div class="card" id="meBox" style="margin-top:14px"></div><h3 style="margin:22px 0 8px">My recent games</h3><div class="card" id="myGames"></div></section>
+<section id="events" class="rv"><h2 data-ck="ev.h">Events</h2><div class="grid" id="evs" style="margin-top:14px"><div class="empty">Loading…</div></div></section>
+<section id="news" class="rv"><h2 data-ck="nw.h">News</h2><div class="grid" id="nws" style="margin-top:14px"><div class="empty">Sign in to read the news inbox.</div></div></section>
+
+<section id="how" class="rv"><h2 data-ck="hw.h">How it works</h2><p class="sub"></p><div class="steps">
+<div class="card step"><div class="n">01</div><h3 data-ck="s1.t">Install or play online</h3><p data-ck="s1.p">Get the app on your phone or open the game right here in your browser.</p></div>
+<div class="card step"><div class="n">02</div><h3 data-ck="s2.t">Create your account</h3><p data-ck="s2.p">Sign up once. The same login works in the game and on the website.</p></div>
+<div class="card step"><div class="n">03</div><h3 data-ck="s3.t">Climb the ranks</h3><p data-ck="s3.p">Win games, grow your rating and reach the top of the leaderboard.</p></div></div></section>
+
+<section id="faq" class="rv"><h2 data-ck="fq.h">Frequently asked questions</h2><p class="sub"></p>
+<details><summary><span data-ck="q1.q">Is ZexChess free to play?</span></summary><p data-ck="q1.a">Yes. ZexChess is free to play. Some boards and piece sets can be unlocked by watching rewarded ads.</p></details>
+<details><summary><span data-ck="q2.q">Which platforms does ZexChess support?</span></summary><p data-ck="q2.a">ZexChess runs on Android and directly in your web browser. More platforms are listed in the Download section when they are ready.</p></details>
+<details><summary><span data-ck="q3.q">Can I play chess with friends online?</span></summary><p data-ck="q3.a">Yes. Create an online room and invite friends with their ZexUID. Moves are validated on the server and ratings update live.</p></details>
+<details><summary><span data-ck="q4.q">Do I need a separate account for the website?</span></summary><p data-ck="q4.a">No. Your ZexChess game account works on the website too. You stay signed in on this device automatically.</p></details>
+<details><summary><span data-ck="q5.q">How strong are the chess bots?</span></summary><p data-ck="q5.a">There are 8 bot levels, from relaxed beginner play up to Zex Apex, which searches deeply and rarely blunders.</p></details></section>
+
+<section class="rv"><div class="fin"><h2 data-ck="cta.h">Your throne is waiting.</h2><p data-ck="cta.p">Join ZexChess and play like royalty.</p><div class="cta" style="justify-content:center;margin:0"><button class="btn big" id="bAuth3"><svg class="i"><use href="#i-crown"/></svg><span data-ck="cta.b">Start playing</span></button></div></div></section>
+<footer><div class="soc" id="soc"></div><div data-ck="ft.c">Created by Paras Sharma · Zex Studio · © ZexChess</div></footer>
+
+<div id="eb"><span>Editing mode: tap any dashed text to change it.</span><button class="btn s" id="ebd">Done</button></div>
+
+<!-- AUTH -->
+<div class="ov" id="ovA"><div class="box"><h2 id="aT">Sign in</h2><p style="color:var(--mu);margin:6px 0 10px">Use the same email and password as the game. You will stay signed in.</p>
+<input id="aE" type="email" placeholder="Email" autocomplete="email"><input id="aP" type="password" placeholder="Password (min 6)" autocomplete="current-password"><div class="msg" id="aM"></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="aGo">Sign in</button><button class="btn g" id="aSw">Create account</button><button class="btn g" id="aX">Close</button></div></div></div>
+
+<!-- ADMIN (tap the logo 7 times) -->
+<div class="ov" id="ovD"><div class="box wide">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h2 style="display:flex;gap:10px;align-items:center"><svg class="i"><use href="#i-shield"/></svg>Admin panel</h2><div style="display:flex;gap:8px"><button class="btn g s" id="dOut">Logout</button><button class="btn g s" id="dX">Close</button></div></div>
+<div id="dLogin"><p style="color:var(--mu)">Login with the admin account. Access is verified on the server.</p><input id="dE" type="email" placeholder="Admin email" autocomplete="email"><input id="dP" type="password" placeholder="Password" autocomplete="current-password"><button class="btn" id="dGo">Login as admin</button></div>
+<div id="dMain" class="hide">
+<div class="tabs" id="dtabs"><button class="btn s on" data-t="tx">Page text</button><button class="btn s" data-t="td">Downloads and APK</button><button class="btn s" data-t="tpl">Play</button><button class="btn s" data-t="tso">Social links</button><button class="btn s" data-t="te">Events</button><button class="btn s" data-t="tn">News</button><button class="btn s" data-t="tf">Files</button><button class="btn s" data-t="tp">Players</button><button class="btn s" data-t="ts">Settings and SEO</button></div>
+
+<div id="tx"><div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px"><button class="btn" id="liveEdit"><svg class="i"><use href="#i-edit"/></svg>Edit directly on the page</button><button class="btn g" id="txSave">Save changes below</button></div><div class="msg" id="txM">Every text of the website is listed here. Changes go live for everyone instantly.</div><div id="txList"></div></div>
+
+<div id="td" class="hide"><h3>Android APK (upload in parts)</h3><p class="msg">Split your APK into raw byte parts (any file splitter), select all parts together. The website joins them and visitors download one APK.</p>
+<div class="two"><div><label class="k">APK file name</label><input id="apN" placeholder="ZexChess.apk"></div><div><label class="k">Version label</label><input id="apV" placeholder="v1.0"></div></div>
+<input type="file" id="apF" multiple><button class="btn" id="apGo"><svg class="i"><use href="#i-upload"/></svg>Upload parts and publish APK</button><div class="bar" id="apB" style="display:block"><i id="apBi"></i></div><div class="msg" id="apM"></div><div id="apL"></div>
+<h3 style="margin-top:26px">Download buttons (PC, Mac, iOS, Linux, Web...)</h3><div id="dRows"></div><div style="display:flex;gap:8px;margin-top:10px"><button class="btn g s" id="dAdd"><svg class="i"><use href="#i-plus"/></svg>Add platform</button><button class="btn s" id="dSave">Save downloads</button></div><div class="msg" id="dM"></div></div>
+
+<div id="tpl" class="hide"><h3>Play section (web version of the game)</h3><p class="msg">Put your HTML5 export on your hosting (for example a folder named play) and enter its address here.</p>
+<label class="k">Game address (URL or relative path like play/index.html)</label><input id="plU" placeholder="play/index.html"><label class="k">Note shown above the Play button (optional)</label><input id="plN" placeholder="Best in landscape. Tap fullscreen for the full game."><button class="btn" id="plSave">Save Play settings</button><div class="msg" id="plM"></div></div>
+
+<div id="tso" class="hide"><h3>Social links and contacts</h3><div id="sRows"></div><div style="display:flex;gap:8px;margin-top:10px"><button class="btn g s" id="sAdd"><svg class="i"><use href="#i-plus"/></svg>Add link</button><button class="btn s" id="sSave">Save links</button></div><div class="msg" id="sM"></div></div>
+
+<div id="te" class="hide"><div class="two"><div><h3 id="eH">New event</h3><input id="eT" placeholder="Title"><textarea id="eB" rows="3" placeholder="Details"></textarea><input id="eI" placeholder="Image URL (https://...)"><input id="eL" placeholder="Link (https://...)"><div class="two"><div><label class="k">Starts</label><input id="eS" type="datetime-local"></div><div><label class="k">Ends (optional)</label><input id="eN" type="datetime-local"></div></div><button class="btn" id="eGo">Publish event</button> <button class="btn g hide" id="eC">Cancel edit</button><div class="msg" id="eM"></div></div><div><h3>All events</h3><div id="eList"></div></div></div></div>
+<div id="tn" class="hide"><div class="two"><div><h3>Post news</h3><input id="nK" value="news" placeholder="Kind (news / update)"><input id="nT" placeholder="Title"><textarea id="nB" rows="3" placeholder="Message"></textarea><input id="nI" placeholder="Image URL (https://...)"><input id="nL" placeholder="Link (https://...)"><button class="btn" id="nGo">Post to inbox</button><div class="msg" id="nM"></div></div><div><h3>Posted</h3><div id="nList"></div></div></div></div>
+<div id="tf" class="hide"><h3>Files</h3><p class="msg">Upload any file (images, installers up to your Supabase file limit) and copy its public link for use in buttons or events.</p><input type="file" id="fF" multiple><button class="btn" id="fGo"><svg class="i"><use href="#i-upload"/></svg>Upload</button><div class="msg" id="fM"></div><div id="fL"></div></div>
+<div id="tp" class="hide"><h3>Players</h3><div id="pList"></div></div>
+<div id="ts" class="hide"><h3>Website</h3><div class="two"><div><label class="k">Default theme for new visitors</label><select id="thD"></select></div><div><label class="k">Site address (for SEO, e.g. https://your-real-domain.example/)</label><input id="seoS" placeholder="https://your-real-domain.example/"></div></div>
+<label class="k">SEO title</label><input id="seoT"><label class="k">SEO description</label><textarea id="seoD" rows="2"></textarea><label class="k">SEO keywords (comma separated)</label><input id="seoK"><button class="btn" id="seoSave">Save website settings</button><div class="msg" id="seoM"></div>
+<h3 style="margin-top:22px">Game</h3><label><input type="checkbox" id="adsOn"> Ads enabled in the game</label><br><button class="btn s" id="sGo">Save game setting</button><div class="msg" id="sM2"></div></div>
+</div></div></div>
+<script>
+const U="https://xomuphmcvczfvgixnodz.supabase.co",K="sb_publishable_6OWk3RND7qsi8j6LQLmSXg_I4M9GQWd";
+const $=i=>document.getElementById(i),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okU=u=>/^https:\/\//i.test(u||"");const ico=n=>`<svg class="i"><use href="#i-${n}"/></svg>`;
+let S=null,ME=null,admin=false;try{S=JSON.parse(localStorage.getItem("zx_s")||"null")}catch(e){}
+const save=()=>{try{S?localStorage.setItem("zx_s",JSON.stringify(S)):localStorage.removeItem("zx_s")}catch(e){}};
+function setS(d){S={access:d.access_token,refresh:d.refresh_token,exp:d.expires_at||Math.floor(Date.now()/1000)+(d.expires_in||3600),uid:d.user&&d.user.id,email:d.user&&d.user.email};save()}
+async function raw(p,o){const r=await fetch(U+p,o);const t=await r.text();let d=null;try{d=t?JSON.parse(t):null}catch(e){d=t}if(!r.ok)throw new Error((d&&(d.message||d.msg||d.error_description||d.error))||("Error "+r.status));return d}
+let refreshing=null;
+async function ensure(){if(S&&S.refresh&&S.exp-60<Date.now()/1000){refreshing=refreshing||raw("/auth/v1/token?grant_type=refresh_token",{method:"POST",headers:{apikey:K,"Content-Type":"application/json"},body:JSON.stringify({refresh_token:S.refresh})}).then(setS).catch(e=>{if(/invalid|expired|not found|revoked/i.test(e.message)){S=null;save();ui()}}).finally(()=>refreshing=null);await refreshing}}
+async function api(p,m,b,x){await ensure();const h=Object.assign({apikey:K,"Content-Type":"application/json"},x||{});if(S)h.Authorization="Bearer "+S.access;return raw(p,{method:m||"GET",headers:h,body:b!==undefined?JSON.stringify(b):undefined})}
+const rest=(p,m,b,x)=>api("/rest/v1/"+p,m,b,x);
+const hue=n=>(n*47)%360,AV=p=>`<span class="av" style="background:hsl(${hue(p.avatar||0)} 35% 38%)">${esc((p.username||"?")[0].toUpperCase())}</span>`;
+
+/* ---------- settings (live from Supabase) ---------- */
+const ST={content:{},social:[],downloads:null,apk:{parts:[]},play:{},theme:{},seo:{}};
+$$("[data-ck]").forEach(e=>e.dataset.d=e.textContent.trim());
+async function loadSettings(){try{(await rest("site_settings?select=key,value")).forEach(x=>{ST[x.key]=x.value})}catch(e){}apply()}
+function apply(){
+  $$("[data-ck]").forEach(el=>{if(document.body.classList.contains("edit")&&el===document.activeElement)return;const v=ST.content&&ST.content[el.dataset.ck];el.textContent=(v!=null&&v!=="")?v:el.dataset.d});
+  renderSoc();renderDl();renderPlay();seo();themeDefault()}
+const IC={instagram:"insta",youtube:"yt",telegram:"tg",x:"x",twitter:"x",facebook:"fb",discord:"chat",whatsapp:"chat",email:"mail",mail:"mail",website:"globe"};
+function renderSoc(){const L=Array.isArray(ST.social)?ST.social:[];$("soc").innerHTML=L.filter(x=>x&&x.u).map(x=>{const k=(x.n||"").toLowerCase();const u=/^(mailto:|https?:)/i.test(x.u)?x.u:(k=="email"?"mailto:"+x.u:"https://"+x.u);return `<a href="${esc(u)}" target="_blank" rel="noopener me" aria-label="${esc(x.n)}" title="${esc(x.n)}">${ico(IC[k]||"link")}</a>`}).join("")}
+const PL={android:["phone","Android"],ios:["phone","iOS"],pc:["monitor","Windows PC"],mac:["laptop","macOS"],linux:["term","Linux"],web:["globe","Web"]};
+function dlList(){return Array.isArray(ST.downloads)&&ST.downloads.length?ST.downloads:[{p:"android",t:"Android APK",d:"Direct download",u:""}]}
+function renderDl(){const apk=ST.apk&&ST.apk.parts&&ST.apk.parts.length?ST.apk:null;
+  $("dls").innerHTML=dlList().map((x,i)=>{const pl=PL[x.p]||["link",x.p||"Link"];const isApk=x.p=="android"&&apk&&!x.u;const has=isApk||okU(x.u)||(x.u&&!/^\s*$/.test(x.u));
+    const meta=isApk?`${esc(apk.ver||"")} ${apk.size?"· "+(apk.size/1048576).toFixed(1)+" MB":""}`:"";
+    return `<div class="card dl"><div class="ic">${ico(pl[0])}</div><h3>${esc(x.t||pl[1])}</h3><p>${esc(x.d||"")} ${meta}</p>${has?(isApk?`<button class="btn" data-apk="1">${ico("dl")}Download APK</button><div class="bar"><i></i></div><div class="msg"></div>`:`<a class="btn" href="${esc(x.u)}" target="_blank" rel="noopener">${ico("dl")}Download</a>`):`<span class="btn g" style="pointer-events:none;opacity:.6">Coming soon</span>`}</div>`}).join("")}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-apk]");if(b)getApk(b)});
+async function getApk(b){const a=ST.apk,bar=b.nextElementSibling,bi=bar.firstChild,m=bar.nextElementSibling;bar.style.display="block";b.disabled=true;m.textContent="Preparing…";
+  try{const bufs=[];for(let i=0;i<a.parts.length;i++){const r=await fetch(a.parts[i].u);if(!r.ok)throw new Error("Part "+(i+1)+" failed");bufs.push(await r.arrayBuffer());bi.style.width=((i+1)/a.parts.length*100)+"%";m.textContent="Downloading part "+(i+1)+" of "+a.parts.length}
+    const blob=new Blob(bufs,{type:"application/vnd.android.package-archive"});const l=document.createElement("a");l.href=URL.createObjectURL(blob);l.download=a.name||"ZexChess.apk";document.body.appendChild(l);l.click();l.remove();m.textContent="Done. Open the file to install."}
+  catch(x){m.className="msg err";m.textContent=x.message}b.disabled=false}
+let loaded=false;
+function renderPlay(){const p=ST.play||{};$("pnote").textContent=p.note||"";const u=p.url||"";$("ptab").classList.toggle("hide",!u);$("pfs").classList.toggle("hide",!u);if(!u&&!$("pbox").querySelector("iframe")){$("pgo").disabled=true;$("pnote").textContent=p.note||"The web version is coming soon."}else $("pgo").disabled=false;if(u)$("ptab").href=u}
+$("pgo").onclick=()=>{const u=(ST.play||{}).url;if(!u)return;const f=document.createElement("iframe");f.src=u;f.allow="fullscreen; autoplay; gamepad; accelerometer; gyroscope";f.setAttribute("allowfullscreen","");$("pbox").appendChild(f);$("ppost").classList.add("hide")};
+$("pfs").onclick=()=>{if(!$("pbox").querySelector("iframe"))$("pgo").click();const el=$("pbox");(el.requestFullscreen||el.webkitRequestFullscreen||function(){}).call(el)};
+function seo(){const s=ST.seo||{};const site=(s.site||"").trim();
+  const T=s.title||document.title,D=s.desc||document.querySelector('meta[name=description]').content,KW=s.kw||document.querySelector('meta[name=keywords]').content;
+  document.title=T;const set=(q,v)=>{const e=document.querySelector(q);if(e)e.setAttribute("content",v)};
+  set("meta[name=description]",D);set("meta[name=keywords]",KW);set("meta[property='og:title']",T);set("meta[property='og:description']",D);set("meta[name='twitter:title']",T);set("meta[name='twitter:description']",D);
+  if(site){let cn=document.getElementById("cn");if(!cn){cn=document.createElement("link");cn.rel="canonical";cn.id="cn";document.head.appendChild(cn)}cn.href=site;let ogu=document.getElementById("ogu");if(!ogu){ogu=document.createElement("meta");ogu.setAttribute("property","og:url");ogu.id="ogu";document.head.appendChild(ogu)}ogu.content=site;set("#ogi",site+"icon-512.png");set("meta[name='twitter:image']",site+"icon-512.png")}
+  const faq=[1,2,3,4,5].map(i=>{const q=document.querySelector(`[data-ck="q${i}.q"]`),a=document.querySelector(`[data-ck="q${i}.a"]`);return q&&a?{"@type":"Question",name:q.textContent,acceptedAnswer:{"@type":"Answer",text:a.textContent}}:null}).filter(Boolean);
+  const dl=dlList().filter(x=>x.u||(x.p=="android"&&ST.apk&&ST.apk.parts&&ST.apk.parts.length)).map(x=>x.u).filter(Boolean);
+  $("ld").textContent=JSON.stringify({"@context":"https://schema.org","@graph":[
+   {"@type":"WebSite",name:"ZexChess",url:site||undefined,description:D,inLanguage:"en"},
+   {"@type":"VideoGame",name:"ZexChess",description:D,genre:["Board game","Strategy","Chess"],gamePlatform:["Android","Web browser"],applicationCategory:"Game",operatingSystem:"Android, Web",author:{"@type":"Person",name:"Paras Sharma"},publisher:{"@type":"Organization",name:"Zex Studio"},image:site?site+"icon-512.png":undefined,offers:{"@type":"Offer",price:"0",priceCurrency:"USD"},playMode:"SinglePlayer, MultiPlayer"},
+   {"@type":"FAQPage",mainEntity:faq}]})}
+/* ---------- themes ---------- */
+const THEMES=[["dark","Dark","#212121"],["light","Light","#ffffff"],["midnight","Midnight","#0b0f1a"],["graphite","Graphite","#000000"],["emerald","Emerald","#07130f"],["violet","Violet","#120b1f"]];
+let userTheme=null;try{userTheme=localStorage.getItem("zx_theme")}catch(e){}
+function setTheme(t,sv){document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=(THEMES.find(x=>x[0]==t)||THEMES[0])[2];if(sv){userTheme=t;try{localStorage.setItem("zx_theme",t)}catch(e){}}$$("#tmm button").forEach(b=>b.classList.toggle("on",b.dataset.t==t))}
+function themeDefault(){if(!userTheme)setTheme((ST.theme&&ST.theme.def)||"dark")}
+$("tmm").innerHTML=THEMES.map(t=>`<button data-t="${t[0]}"><span style="background:${t[2]}"></span>${t[1]}</button>`).join("");
+$("tmm").onclick=e=>{const b=e.target.closest("button");if(b){setTheme(b.dataset.t,true);$("tmm").classList.remove("show")}};
+$("tmb").onclick=e=>{e.stopPropagation();$("tmm").classList.toggle("show")};document.addEventListener("click",()=>$("tmm").classList.remove("show"));
+if(userTheme)setTheme(userTheme);
+/* ---------- boards and pieces (real game assets) ---------- */
+const PI={P:0,N:1,B:2,R:3,Q:4,K:5};
+const pcH=c=>`<i class="pc" style="--x:${PI[c[1]]*20}%;--y:${c[0]=="w"?0:100}%"></i>`;
+function squares(el){let h="";for(let r=0;r<8;r++)for(let c=0;c<8;c++)h+=`<div class="q${(r+c)&1?" d":""}" data-s="${c}${r}"></div>`;el.insertAdjacentHTML("afterbegin",h)}
+const BACK="RNBQKBNR".split("");
+function startPos(el){squares(el);const q=[...el.querySelectorAll(".q")];BACK.forEach((p,c)=>{q[c].innerHTML=pcH("b"+p);q[8+c].innerHTML=pcH("bP");q[48+c].innerHTML=pcH("wP");q[56+c].innerHTML=pcH("w"+p)})}
+function setLook(b,s,sv){const r=document.documentElement.style;if(b)r.setProperty("--board",`url(assets/boards/${b}.webp)`);if(s)r.setProperty("--set",`url(assets/pieces/${s}.webp)`);if(b)$("cbn").textContent=nice(b);if(s)$("cpn").textContent=nice(s);$$("#cbc button").forEach(x=>x.classList.toggle("on",x.dataset.nm==b));$$("#cpc button").forEach(x=>x.classList.toggle("on",x.dataset.nm==s));if(sv){try{b&&localStorage.setItem("zx_b",b);s&&localStorage.setItem("zx_s",s)}catch(e){}}}
+const nice=n=>n.replace(/_/g," ");
+let curB="classic_wood",curS="classic_wood";try{curB=localStorage.getItem("zx_b")||curB;curS=localStorage.getItem("zx_s")||curS}catch(e){}
+setLook(curB,curS);startPos($("cbd"));startPos($("pbd"));
+/* hero board animation */
+(function(){const bd=$("bd"),pc=$("pcs");squares(bd);bd.appendChild(pc);
+const INIT=[["wK",4,7],["wQ",3,7],["wR",0,7],["wN",5,5],["wB",2,4],["wP",4,4],["wP",3,6],["bK",4,0],["bQ",3,0],["bR",7,0],["bN",2,2],["bB",5,0],["bP",4,3],["bP",3,2]];
+const STEPS=[[1,7,3,-1],[10,3,4,-1],[3,4,3,12],[8,6,3,-1],[4,5,1,-1],[7,4,1,-1],[1,6,3,8]];
+const E=[],pos=[],T=(c,r)=>`translate(${c*100}%,${r*100}%)`;
+INIT.forEach((p,i)=>{const d=document.createElement("div");d.className="p";d.innerHTML=pcH(p[0]);pc.appendChild(d);E.push(d);pos.push([p[1],p[2]])});
+const reset=()=>{E.forEach((d,i)=>{d.style.transition="none";d.classList.remove("x");pos[i]=[INIT[i][1],INIT[i][2]];d.style.transform=T(...pos[i])});void pc.offsetWidth;E.forEach(d=>d.style.transition="")};
+const hl=(a,b)=>{bd.querySelectorAll(".h").forEach(q=>q.classList.remove("h"));[a,b].forEach(p=>{const q=bd.querySelector(`[data-s="${p[0]}${p[1]}"]`);q&&q.classList.add("h")})};
+let k=0;reset();
+function step(){if(k>=STEPS.length){setTimeout(()=>{pc.classList.add("fo");setTimeout(()=>{reset();pc.classList.remove("fo");bd.querySelectorAll(".h").forEach(q=>q.classList.remove("h"));k=0;setTimeout(step,900)},700)},1800);return}
+ const [i,c,r,cap]=STEPS[k++];const from=pos[i].slice();if(cap>=0)E[cap].classList.add("x");pos[i]=[c,r];E[i].style.transform=T(c,r);hl(from,[c,r]);$("th").style.visibility=INIT[i][0][0]=="w"?"visible":"hidden";setTimeout(step,1500)}
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setTimeout(step,1400)})();
+/* customizer chips (lazy) */
+let chipsDone=false;
+fetch("assets/catalog.json").then(r=>r.json()).then(c=>{
+  $("cbc").innerHTML=c.boards.map(n=>`<button data-nm="${n}" title="${nice(n)}" aria-label="${nice(n)}"><div class="cb" data-u="assets/boards/${n}.webp"></div></button>`).join("");
+  $("cpc").innerHTML=c.pieces.map(n=>`<button data-nm="${n}" title="${nice(n)}" aria-label="${nice(n)}"><div class="cb" data-u="assets/pieces/${n}.webp"></div></button>`).join("");
+  const lz=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const d=e.target;d.style.setProperty("--u",`url(${d.dataset.u})`);lz.unobserve(d)}}),{rootMargin:"200px"});
+  $$(".cb").forEach(d=>lz.observe(d));setLook(curB,curS);
+  $("cbc").onclick=e=>{const b=e.target.closest("button");if(b){curB=b.dataset.nm;setLook(curB,null,1)}};$("cpc").onclick=e=>{const b=e.target.closest("button");if(b){curS=b.dataset.nm;setLook(null,curS,1)}}}).catch(()=>{});
+/* ---------- auth ---------- */
+let mode="in";
+const aShow=m=>{mode=m;$("aT").textContent=m=="in"?"Sign in":"Create account";$("aGo").textContent=m=="in"?"Sign in":"Sign up";$("aSw").textContent=m=="in"?"Create account":"I have an account";$("aM").textContent="";$("ovA").classList.add("show")};
+$("bAuth").onclick=()=>S?logout():aShow("in");$("bAuth3").onclick=()=>S?(location.hash="me"):aShow("up");$("aX").onclick=()=>$("ovA").classList.remove("show");$("aSw").onclick=()=>aShow(mode=="in"?"up":"in");
+async function signIn(e,p){setS(await raw("/auth/v1/token?grant_type=password",{method:"POST",headers:{apikey:K,"Content-Type":"application/json"},body:JSON.stringify({email:e,password:p})}))}
+$("aGo").onclick=async()=>{const e=$("aE").value.trim(),p=$("aP").value,m=$("aM");m.className="msg";m.textContent="Please wait…";
+ try{if(mode=="up")await raw("/functions/v1/signup",{method:"POST",headers:{apikey:K,"Content-Type":"application/json",Authorization:"Bearer "+K},body:JSON.stringify({email:e,password:p})});
+  await signIn(e,p);$("ovA").classList.remove("show");$("aP").value="";ui();loadAll();rt();checkAdmin(true)}catch(x){m.className="msg err";m.textContent=/invalid|credentials/i.test(x.message)?"Wrong email or password":x.message}};
+async function logout(){try{await api("/auth/v1/logout","POST",{})}catch(e){}S=null;ME=null;admin=false;save();ui();loadAll();rt()}
+function ui(){$("bAuth").textContent=S?"Logout":"Sign in";$("me").classList.toggle("hide",!S)}
+/* ---------- data ---------- */
+async function loadBoard(){if(!S){$("lb").innerHTML='<div class="empty">Sign in to see the live leaderboard.</div>';return}
+ try{const r=await rest("profiles?select=id,username,avatar,rating,wins,losses,draws,zex_uid&onboarded=eq.true&order=rating.desc&limit=50");
+  $("lb").innerHTML=r.length?`<table><tr><th>#</th><th>Player</th><th>Rating</th><th>W</th><th>L</th><th>D</th></tr>${r.map((p,i)=>`<tr class="${p.id==S.uid?"me":""}"><td class="rk">${i+1}</td><td>${AV(p)}${esc(p.username)}</td><td><b>${p.rating}</b></td><td>${p.wins}</td><td>${p.losses}</td><td>${p.draws}</td></tr>`).join("")}</table>`:'<div class="empty">No players yet.</div>';
+  ME=r.find(p=>p.id==S.uid)||(await rest("profiles?id=eq."+S.uid+"&select=*"))[0];drawMe()}catch(e){$("lb").innerHTML='<div class="empty">'+esc(e.message)+'</div>'}}
+function drawMe(){if(!ME)return;$("meBox").innerHTML=`<div class="prof">${AV(ME)}<div><h3 style="font-size:22px">${esc(ME.username||"Player")}</h3><small style="color:var(--mu)">ZexUID: ${esc(ME.zex_uid)} · ${esc(S.email||"")}</small></div><div class="stat"><b>${ME.rating}</b><span>Rating</span></div><div class="stat"><b>${ME.wins}</b><span>Wins</span></div><div class="stat"><b>${ME.losses}</b><span>Losses</span></div><div class="stat"><b>${ME.draws}</b><span>Draws</span></div></div>`}
+async function loadGames(){if(!S)return;try{const g=await rest("games?select=id,white,black,status,result,reason,created_at,moves&order=created_at.desc&limit=8");
+ const ids=[...new Set(g.flatMap(x=>[x.white,x.black]))];const ps=ids.length?await rest("profiles?select=id,username&id=in.("+ids.join(",")+")"):[];const nm={};ps.forEach(p=>nm[p.id]=p.username);
+ $("myGames").innerHTML=g.length?g.map(x=>`<div class="row"><div><b>${esc(nm[x.white]||"?")}</b> vs <b>${esc(nm[x.black]||"?")}</b><small>${new Date(x.created_at).toLocaleString()} · ${(x.moves||[]).length} moves</small></div><span>${x.status=="active"?'<span class="dot"></span> live':esc(x.result||"")+" "+esc(x.reason||"")}</span></div>`).join(""):'<div class="empty">No games yet. Play one in the app!</div>'}catch(e){}}
+const cardH=x=>`<div class="card">${okU(x.image_url)?`<img class="ev" src="${esc(x.image_url)}" alt="" loading="lazy">`:""}${x.kind?`<small style="color:var(--mu)">${esc(x.kind)}</small>`:""}<h3>${esc(x.title)}</h3><p>${esc(x.body)}</p>${okU(x.link_url)?`<p style="margin-top:10px"><a href="${esc(x.link_url)}" target="_blank" rel="noopener" style="text-decoration:underline">Open ${ico("arrow")}</a></p>`:""}</div>`;
+async function loadEvents(){try{const r=await rest("events?select=*&order=starts_at.desc&limit=12");$("evs").innerHTML=r.length?r.map(cardH).join(""):'<div class="empty">No live events right now.</div>'}catch(e){}}
+async function loadNews(){if(!S)return;try{const r=await rest("announcements?select=*&order=created_at.desc&limit=12");$("nws").innerHTML=r.length?r.map(cardH).join(""):'<div class="empty">No news yet.</div>'}catch(e){}}
+const loadAll=()=>{loadBoard();loadGames();loadEvents();loadNews();if(admin)adminRefresh()};
+/* ---------- realtime ---------- */
+let ws,hb,tm,ref=0,debt,debs;
+function rt(){try{clearInterval(hb);if(ws){ws.onclose=null;ws.close()}}catch(e){}
+ ws=new WebSocket("wss://"+U.replace("https://","")+"/realtime/v1/websocket?apikey="+K+"&vsn=1.0.0");
+ ws.onopen=()=>{const pc=["profiles","events","announcements","games","site_settings"].map(t=>({event:"*",schema:"public",table:t}));ws.send(JSON.stringify({topic:"realtime:zx-site",event:"phx_join",payload:{config:{postgres_changes:pc},access_token:S?S.access:K},ref:String(++ref)}));hb=setInterval(()=>ws.readyState==1&&ws.send(JSON.stringify({topic:"phoenix",event:"heartbeat",payload:{},ref:String(++ref)})),25000)};
+ ws.onmessage=m=>{let d;try{d=JSON.parse(m.data)}catch(e){return}
+  if(d.event=="phx_reply"&&d.payload&&d.payload.status=="ok"&&String(d.topic).startsWith("realtime:"))live(true);
+  if(d.event=="postgres_changes"){const t=d.payload&&d.payload.data&&d.payload.data.table;if(t=="site_settings"){clearTimeout(debs);debs=setTimeout(loadSettings,300)}else{clearTimeout(debt);debt=setTimeout(loadAll,400)}}
+  if(d.event=="phx_error"||d.event=="phx_close")live(false)};
+ ws.onclose=()=>{live(false);clearTimeout(tm);tm=setTimeout(rt,3000)}}
+function live(on){const l=$("lv");l.classList.toggle("on",on);l.lastChild.textContent=on?"live":"reconnecting"}
+setInterval(()=>{loadAll();loadSettings()},30000);setInterval(ensure,240000);
+/* ---------- admin (tap logo 7 times) ---------- */
+let taps=0,tt;
+$("logo").onclick=()=>{taps++;clearTimeout(tt);tt=setTimeout(()=>taps=0,3000);if(taps>=7){taps=0;$("ovD").classList.add("show");if(S)checkAdmin()}};
+const openAdmin=()=>{$("ovD").classList.add("show");if(S)checkAdmin()};
+{let lt=0;document.querySelector(".hero h1").addEventListener("pointerup",()=>{if(document.body.classList.contains("edit"))return;const n=Date.now();if(n-lt<450){lt=0;openAdmin()}else lt=n})}
+$("dX").onclick=()=>$("ovD").classList.remove("show");
+async function checkAdmin(quiet){try{admin=(await api("/rest/v1/rpc/is_admin","POST",{}))===true}catch(e){admin=false}
+ $("dLogin").classList.toggle("hide",admin);$("dMain").classList.toggle("hide",!admin);if(admin){adminRefresh();buildTx();buildAdminForms()}else if(S&&!quiet)alert("This account is not an admin.")}
+$("dGo").onclick=async()=>{try{await signIn($("dE").value.trim(),$("dP").value);$("dP").value="";ui();rt();await checkAdmin();loadAll()}catch(e){alert(e.message)}};
+$("dOut").onclick=async()=>{$("ovD").classList.remove("show");await logout();$("dLogin").classList.remove("hide");$("dMain").classList.add("hide")};
+$$("#dtabs button").forEach(b=>b.onclick=()=>{$$("#dtabs button").forEach(x=>x.classList.toggle("on",x==b));["tx","td","tpl","tso","te","tn","tf","tp","ts"].forEach(i=>$(i).classList.toggle("hide",i!=b.dataset.t));if(b.dataset.t=="tf")fileList();if(b.dataset.t=="tx")buildTx();adminRefresh()});
+const say=(id,t,c)=>{const e=$(id);e.className="msg "+(c||"");e.textContent=t};
+async function setSetting(key,val){await rest("site_settings?on_conflict=key","POST",{key,value:val,updated_at:new Date().toISOString()},{Prefer:"resolution=merge-duplicates,return=minimal"});ST[key]=val;apply()}
+/* text editing: form + direct on-page */
+function buildTx(){const L=$("txList");L.innerHTML="";$$("[data-ck]").forEach(el=>{const k=el.dataset.ck;if(L.querySelector(`[data-k="${k}"]`))return;const long=el.dataset.d.length>60;const d=document.createElement("div");d.className="er";d.innerHTML=`<code>${esc(k)}</code>${long?"<textarea></textarea>":"<input>"}`;const f=d.lastChild;f.dataset.k=k;f.value=el.textContent;f.dataset.o=f.value;L.appendChild(d)})}
+$("txSave").onclick=async()=>{const c=Object.assign({},ST.content);let n=0;$$("#txList [data-k]").forEach(f=>{if(f.value!==f.dataset.o){c[f.dataset.k]=f.value.trim();n++}});if(!n)return say("txM","Nothing changed.");try{await setSetting("content",c);say("txM",n+" text(s) saved. Live now.","ok");buildTx()}catch(e){say("txM",e.message,"err")}};
+$("liveEdit").onclick=()=>{$("ovD").classList.remove("show");document.body.classList.add("edit");$$("[data-ck]").forEach(el=>el.contentEditable=el.contentEditable=="true"?"true":"plaintext-only")};
+$("ebd").onclick=()=>{document.body.classList.remove("edit");$$("[data-ck]").forEach(el=>el.removeAttribute("contenteditable"))};
+document.addEventListener("click",e=>{if(document.body.classList.contains("edit")&&e.target.closest("[data-ck]")&&!e.target.closest("#eb")){e.preventDefault()}},true);
+document.addEventListener("focusout",async e=>{const el=e.target;if(!document.body.classList.contains("edit")||!el.dataset||!el.dataset.ck)return;const k=el.dataset.ck,v=el.textContent.trim();const cur=(ST.content&&ST.content[k])??el.dataset.d;if(v===cur)return;const c=Object.assign({},ST.content);if(v===""||v===el.dataset.d)delete c[k];else c[k]=v;try{await setSetting("content",c)}catch(x){alert(x.message)}});
+document.addEventListener("keydown",e=>{if(document.body.classList.contains("edit")&&e.key=="Enter"&&e.target.dataset&&e.target.dataset.ck){e.preventDefault();e.target.blur()}});
+/* downloads, social, play, seo forms */
+function rowDl(x){const d=document.createElement("div");d.className="lr";d.style.marginBottom="8px";d.innerHTML=`<select>${Object.keys(PL).map(k=>`<option value="${k}" ${x.p==k?"selected":""}>${PL[k][1]}</option>`).join("")}</select><input placeholder="Button title" value="${esc(x.t||"")}"><div style="display:grid;gap:6px"><input placeholder="Download link (leave empty for Android APK parts)" value="${esc(x.u||"")}"><input placeholder="Short note" value="${esc(x.d||"")}"></div><button class="btn g s">${ico("trash")}</button>`;d.lastChild.onclick=()=>d.remove();return d}
+function rowSo(x){const d=document.createElement("div");d.className="lr";d.style.gridTemplateColumns="140px 1fr auto";d.style.marginBottom="8px";d.innerHTML=`<select>${["Instagram","YouTube","Telegram","Discord","WhatsApp","X","Facebook","Email","Website"].map(k=>`<option ${(x.n||"")==k?"selected":""}>${k}</option>`).join("")}</select><input placeholder="Link or email" value="${esc(x.u||"")}"><button class="btn g s">${ico("trash")}</button>`;d.lastChild.onclick=()=>d.remove();return d}
+function buildAdminForms(){const D=$("dRows");D.innerHTML="";dlList().forEach(x=>D.appendChild(rowDl(x)));const So=$("sRows");So.innerHTML="";(ST.social||[]).forEach(x=>So.appendChild(rowSo(x)));
+ $("plU").value=(ST.play||{}).url||"";$("plN").value=(ST.play||{}).note||"";$("apN").value=(ST.apk||{}).name||"ZexChess.apk";$("apV").value=(ST.apk||{}).ver||"";
+ $("thD").innerHTML=THEMES.map(t=>`<option value="${t[0]}" ${((ST.theme||{}).def||"dark")==t[0]?"selected":""}>${t[1]}</option>`).join("");const s=ST.seo||{};$("seoS").value=s.site||"";$("seoT").value=s.title||document.title;$("seoD").value=s.desc||document.querySelector("meta[name=description]").content;$("seoK").value=s.kw||document.querySelector("meta[name=keywords]").content;apkList()}
+$("dAdd").onclick=()=>$("dRows").appendChild(rowDl({p:"pc"}));$("sAdd").onclick=()=>$("sRows").appendChild(rowSo({n:"Instagram"}));
+$("dSave").onclick=async()=>{const L=$$("#dRows .lr").map(r=>({p:r.children[0].value,t:r.children[1].value.trim(),u:r.children[2].children[0].value.trim(),d:r.children[2].children[1].value.trim()}));try{await setSetting("downloads",L);say("dM","Saved. Live now.","ok")}catch(e){say("dM",e.message,"err")}};
+$("sSave").onclick=async()=>{const L=$$("#sRows .lr").map(r=>({n:r.children[0].value,u:r.children[1].value.trim()})).filter(x=>x.u);try{await setSetting("social",L);say("sM","Saved. Live now.","ok")}catch(e){say("sM",e.message,"err")}};
+$("plSave").onclick=async()=>{try{await setSetting("play",{url:$("plU").value.trim(),note:$("plN").value.trim()});say("plM","Saved. Live now.","ok")}catch(e){say("plM",e.message,"err")}};
+$("seoSave").onclick=async()=>{try{await setSetting("theme",{def:$("thD").value});await setSetting("seo",{site:$("seoS").value.trim(),title:$("seoT").value.trim(),desc:$("seoD").value.trim(),kw:$("seoK").value.trim()});say("seoM","Saved. Live now.","ok")}catch(e){say("seoM",e.message,"err")}};
+/* uploads (storage bucket site-files) */
+async function up(path,file,onp){await ensure();return new Promise((res,rej)=>{const x=new XMLHttpRequest();x.open("POST",U+"/storage/v1/object/site-files/"+path.split("/").map(encodeURIComponent).join("/"));x.setRequestHeader("apikey",K);x.setRequestHeader("Authorization","Bearer "+S.access);x.setRequestHeader("x-upsert","true");x.setRequestHeader("Content-Type",file.type||"application/octet-stream");x.upload.onprogress=e=>e.lengthComputable&&onp&&onp(e.loaded/e.total);x.onload=()=>x.status<300?res():rej(new Error((x.responseText||"Upload failed "+x.status).slice(0,200)));x.onerror=()=>rej(new Error("Network error"));x.send(file)})}
+const pub=n=>U+"/storage/v1/object/public/site-files/"+n.split("/").map(encodeURIComponent).join("/");
+const safe=n=>n.replace(/[^A-Za-z0-9._-]+/g,"_");
+function apkList(){const a=ST.apk||{parts:[]};$("apL").innerHTML=a.parts&&a.parts.length?`<div class="msg ok">Live APK: ${esc(a.name||"")} ${esc(a.ver||"")} · ${a.parts.length} part(s) · ${(a.size/1048576).toFixed(1)} MB</div>`:'<div class="msg">No APK uploaded yet.</div>'}
+$("apGo").onclick=async()=>{const fs=[...$("apF").files].sort((a,b)=>a.name.localeCompare(b.name,undefined,{numeric:true}));if(!fs.length)return say("apM","Select the APK part files first.","err");
+ const tot=fs.reduce((s,f)=>s+f.size,0),tag=Date.now().toString(36),parts=[];let done=0;
+ try{for(let i=0;i<fs.length;i++){const f=fs[i],nm=`apk-${tag}-${String(i+1).padStart(3,"0")}-${safe(f.name)}`;say("apM",`Uploading part ${i+1} of ${fs.length}…`);await up(nm,f,p=>{$("apBi").style.width=((done+p*f.size)/tot*100)+"%"});done+=f.size;parts.push({n:nm,u:pub(nm),s:f.size})}
+  await setSetting("apk",{parts,name:$("apN").value.trim()||"ZexChess.apk",ver:$("apV").value.trim(),size:tot});say("apM","APK published. Visitors can download it now.","ok");apkList();$("apF").value=""}catch(e){say("apM",e.message,"err")}};
+async function fileList(){try{const r=await api("/storage/v1/object/list/site-files","POST",{prefix:"",limit:200,sortBy:{column:"created_at",order:"desc"}});const L=$("fL");L.innerHTML="";(r||[]).filter(x=>x.id).forEach(x=>{const d=document.createElement("div");d.className="row";d.innerHTML=`<div style="min-width:0;overflow:hidden"><b style="word-break:break-all">${esc(x.name)}</b><small>${((x.metadata&&x.metadata.size||0)/1048576).toFixed(2)} MB</small></div>`;const w=document.createElement("div");w.style.cssText="display:flex;gap:6px";const c=document.createElement("button");c.className="btn g s";c.innerHTML=ico("copy")+"Copy link";c.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(pub(x.name));c.textContent="Copied"};const t=document.createElement("button");t.className="btn g s";t.innerHTML=ico("trash");t.onclick=async()=>{if(confirm("Delete this file?")){await api("/storage/v1/object/site-files/"+encodeURIComponent(x.name),"DELETE");fileList()}};w.append(c,t);d.appendChild(w);L.appendChild(d)});if(!L.children.length)L.innerHTML='<div class="empty">No files yet.</div>'}catch(e){say("fM",e.message,"err")}}
+$("fGo").onclick=async()=>{const fs=[...$("fF").files];if(!fs.length)return say("fM","Select files first.","err");try{for(const f of fs){say("fM","Uploading "+f.name+"…");await up(Date.now().toString(36)+"-"+safe(f.name),f)}say("fM","Uploaded.","ok");$("fF").value="";fileList()}catch(e){say("fM",e.message,"err")}};
+/* events / news / players / ads (admin) */
+const row=(t,sub,btns)=>{const d=document.createElement("div");d.className="row";d.innerHTML=`<div style="min-width:0"><b>${esc(t)}</b><small>${esc(sub)}</small></div>`;const w=document.createElement("div");w.style.cssText="display:flex;gap:6px";btns.forEach(([n,f])=>{const b=document.createElement("button");b.className="btn g s";b.textContent=n;b.onclick=async()=>{try{await f()}catch(e){alert(e.message)}};w.appendChild(b)});d.appendChild(w);return d};
+let editE=null;
+async function adminRefresh(){if(!admin)return;try{const ev=await rest("events?select=*&order=created_at.desc&limit=50");const L=$("eList");L.innerHTML="";if(!ev.length)L.textContent="No events.";
+ ev.forEach(x=>L.appendChild(row(x.title,(x.active?"live":"hidden")+" · "+new Date(x.starts_at).toLocaleString(),[["Edit",()=>{editE=x;$("eH").textContent="Edit event";$("eGo").textContent="Save changes";$("eC").classList.remove("hide");$("eT").value=x.title;$("eB").value=x.body||"";$("eI").value=x.image_url||"";$("eL").value=x.link_url||""}],[x.active?"Hide":"Show",async()=>{await rest("events?id=eq."+x.id,"PATCH",{active:!x.active})}],["Delete",async()=>{if(confirm("Delete event?"))await rest("events?id=eq."+x.id,"DELETE")}]])));
+ const nw=await rest("announcements?select=*&order=created_at.desc&limit=30");const N=$("nList");N.innerHTML="";if(!nw.length)N.textContent="Nothing posted.";nw.forEach(x=>N.appendChild(row(x.title,x.kind+" · "+new Date(x.created_at).toLocaleString(),[["Delete",async()=>{if(confirm("Delete post?"))await rest("announcements?id=eq."+x.id,"DELETE")}]])));
+ const pl=await rest("profiles?select=username,zex_uid,rating,wins,losses,draws,created_at&order=created_at.desc&limit=200");const P=$("pList");P.innerHTML="";pl.forEach(p=>P.appendChild(row(p.username||"(no name)",`${p.zex_uid} · rating ${p.rating} · W${p.wins} L${p.losses} D${p.draws}`,[])));
+ const c=await rest("app_config?key=eq.ads_enabled&select=value");$("adsOn").checked=!(c&&c.length&&c[0].value===false)}catch(e){}}
+function endE(){editE=null;$("eH").textContent="New event";$("eGo").textContent="Publish event";$("eC").classList.add("hide");["eT","eB","eI","eL","eS","eN"].forEach(i=>$(i).value="")}$("eC").onclick=endE;
+$("eGo").onclick=async()=>{const t=$("eT").value.trim();if(!t)return say("eM","Enter a title","err");if(($("eI").value&&!okU($("eI").value))||($("eL").value&&!okU($("eL").value)))return say("eM","Links must start with https://","err");
+ const r={title:t,body:$("eB").value.trim(),image_url:$("eI").value.trim()||null,link_url:$("eL").value.trim()||null};if($("eS").value)r.starts_at=new Date($("eS").value).toISOString();if($("eN").value)r.ends_at=new Date($("eN").value).toISOString();
+ try{if(editE)await rest("events?id=eq."+editE.id,"PATCH",r,{Prefer:"return=minimal"});else{r.active=true;await rest("events","POST",r,{Prefer:"return=minimal"})}say("eM","Saved. Website and app update live.","ok");endE()}catch(e){say("eM",e.message,"err")}};
+$("nGo").onclick=async()=>{const t=$("nT").value.trim();if(!t)return say("nM","Enter a title","err");if(($("nI").value&&!okU($("nI").value))||($("nL").value&&!okU($("nL").value)))return say("nM","Links must start with https://","err");
+ try{await rest("announcements","POST",{kind:$("nK").value.trim()||"news",title:t,body:$("nB").value.trim(),image_url:$("nI").value.trim()||null,link_url:$("nL").value.trim()||null},{Prefer:"return=minimal"});say("nM","Posted","ok");["nT","nB","nI","nL"].forEach(i=>$(i).value="")}catch(e){say("nM",e.message,"err")}};
+$("sGo").onclick=async()=>{try{await rest("app_config?on_conflict=key","POST",{key:"ads_enabled",value:$("adsOn").checked},{Prefer:"resolution=merge-duplicates,return=minimal"});say("sM2","Saved","ok")}catch(e){say("sM2",e.message,"err")}};
+/* ---------- polish: curtain, progress, glow, reveal, count-up, tilt ---------- */
+addEventListener("load",()=>setTimeout(()=>$("cur").classList.add("open"),450));setTimeout(()=>$("cur").classList.add("open"),2500);
+const g=$("glow"),pg=$("pg");addEventListener("mousemove",e=>{g.style.left=e.clientX+"px";g.style.top=e.clientY+"px"});
+addEventListener("scroll",()=>{const h=document.documentElement;pg.style.width=(scrollY/Math.max(1,h.scrollHeight-innerHeight)*100)+"%"},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add("in");t.querySelectorAll("[data-n]").forEach(n=>{const to=+n.dataset.n,t0=performance.now();(function f(t1){const p=Math.min(1,(t1-t0)/1400);n.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)});io.unobserve(t)}),{threshold:.12});
+$$(".rv").forEach(el=>io.observe(el));
+document.addEventListener("mousemove",e=>{const c=e.target.closest&&e.target.closest(".card");if(!c)return;const b=c.getBoundingClientRect();c.style.setProperty("--ry",((e.clientX-b.left)/b.width-.5)*6+"deg");c.style.setProperty("--rx",(-((e.clientY-b.top)/b.height-.5))*6+"deg")});
+document.addEventListener("mouseout",e=>{const c=e.target.closest&&e.target.closest(".card");if(c){c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")}});
+/* ---------- start ---------- */
+ui();loadSettings();loadAll();rt();
+if(S){api("/auth/v1/user").then(()=>checkAdmin(true)).catch(()=>{})}
+
+</script></body></html>
