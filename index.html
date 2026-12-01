@@ -295,8 +295,8 @@ async function getApk(b){const a=ST.apk,bar=b.nextElementSibling,bi=bar.firstChi
     const blob=new Blob(bufs,{type:"application/vnd.android.package-archive"});const l=document.createElement("a");l.href=URL.createObjectURL(blob);l.download=a.name||"ZexChess.apk";document.body.appendChild(l);l.click();l.remove();m.textContent="Done. Open the file to install."}
   catch(x){m.className="msg err";m.textContent=x.message}b.disabled=false}
 let loaded=false;
-function renderPlay(){const p=ST.play||{};$("pnote").textContent=p.note||"";const u=p.url||"";$("ptab").classList.toggle("hide",!u);$("pfs").classList.toggle("hide",!u);if(!u&&!$("pbox").querySelector("iframe")){$("pgo").disabled=true;$("pnote").textContent=p.note||"The web version is coming soon."}else $("pgo").disabled=false;if(u)$("ptab").href=u}
-$("pgo").onclick=()=>{const u=(ST.play||{}).url;if(!u)return;const f=document.createElement("iframe");f.src=u;f.allow="fullscreen; autoplay; gamepad; accelerometer; gyroscope";f.setAttribute("allowfullscreen","");$("pbox").appendChild(f);$("ppost").classList.add("hide")};
+function renderPlay(){const p=ST.play||{};$("pnote").textContent=p.note||"";const u=p.url||"play/index.html";$("ptab").classList.toggle("hide",!u);$("pfs").classList.toggle("hide",!u);if(!u&&!$("pbox").querySelector("iframe")){$("pgo").disabled=true;$("pnote").textContent=p.note||"The web version is coming soon."}else $("pgo").disabled=false;if(u)$("ptab").href=u}
+$("pgo").onclick=()=>{const u=(ST.play||{}).url||"play/index.html";if(!u)return;const f=document.createElement("iframe");f.src=u;f.allow="fullscreen; autoplay; gamepad; accelerometer; gyroscope";f.setAttribute("allowfullscreen","");$("pbox").appendChild(f);$("ppost").classList.add("hide")};
 $("pfs").onclick=()=>{if(!$("pbox").querySelector("iframe"))$("pgo").click();const el=$("pbox");(el.requestFullscreen||el.webkitRequestFullscreen||function(){}).call(el)};
 function seo(){const s=ST.seo||{};const site=(s.site||"").trim();
   const T=s.title||document.title,D=s.desc||document.querySelector('meta[name=description]').content,KW=s.kw||document.querySelector('meta[name=keywords]').content;
